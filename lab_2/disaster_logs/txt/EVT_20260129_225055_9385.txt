@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225055_9385
+Type: EARTHQUAKE
+Location: Riverside Zone
+Severity: SEVERE (44.71%)
+Affected Area: 300.06 km²
+Casualties: 50

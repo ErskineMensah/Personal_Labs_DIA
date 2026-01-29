@@ -1,0 +1,10 @@
+{
+    "type": "TORNADO",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 80.94,
+    "affected_area": 93.86,
+    "casualties": 288,
+    "location": "Iron Port",
+    "event_id": "EVT_20260129_225050_3592",
+    "timestamp": "2026-01-29T22:50:50.316533"
+}

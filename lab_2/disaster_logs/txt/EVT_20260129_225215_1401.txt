@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225215_1401
+Type: HURRICANE
+Location: Riverside Zone
+Severity: EXTREME (64.56%)
+Affected Area: 290.62 km²
+Casualties: 133

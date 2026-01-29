@@ -1,0 +1,10 @@
+{
+    "type": "EARTHQUAKE",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 85.61,
+    "affected_area": 255.19,
+    "casualties": 320,
+    "location": "Iron Port",
+    "event_id": "EVT_20260129_225325_1340",
+    "timestamp": "2026-01-29T22:53:25.317027"
+}

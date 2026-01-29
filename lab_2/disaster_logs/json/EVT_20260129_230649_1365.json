@@ -1,0 +1,10 @@
+{
+    "type": "FLOOD",
+    "severity": "EXTREME",
+    "damage_pct": 70.54,
+    "affected_area": 385.79,
+    "casualties": 140,
+    "location": "Dusty Outpost",
+    "event_id": "EVT_20260129_230649_1365",
+    "timestamp": "2026-01-29T23:06:49.263065"
+}

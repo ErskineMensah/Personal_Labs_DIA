@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_230644_4472
+Type: EARTHQUAKE
+Location: Echo Peaks
+Severity: MINIMAL (19.58%)
+Affected Area: 245.11 km²
+Casualties: 27

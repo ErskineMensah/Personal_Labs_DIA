@@ -1,0 +1,10 @@
+{
+    "type": "TORNADO",
+    "severity": "EXTREME",
+    "damage_pct": 69.73,
+    "affected_area": 414.31,
+    "casualties": 220,
+    "location": "Neon Heights",
+    "event_id": "EVT_20260129_225000_4080",
+    "timestamp": "2026-01-29T22:50:00.316508"
+}

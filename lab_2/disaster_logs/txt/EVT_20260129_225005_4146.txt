@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225005_4146
+Type: EARTHQUAKE
+Location: Dusty Outpost
+Severity: EXTREME (71.16%)
+Affected Area: 16.01 km²
+Casualties: 282

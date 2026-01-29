@@ -1,0 +1,10 @@
+{
+    "type": "HURRICANE",
+    "severity": "MODERATE",
+    "damage_pct": 26.96,
+    "affected_area": 241.04,
+    "casualties": 80,
+    "location": "Green Valley",
+    "event_id": "EVT_20260129_230629_3684",
+    "timestamp": "2026-01-29T23:06:29.263984"
+}

@@ -1,0 +1,10 @@
+{
+    "type": "FLOOD",
+    "severity": "MODERATE",
+    "damage_pct": 30.35,
+    "affected_area": 54.93,
+    "casualties": 97,
+    "location": "Azure Coast",
+    "event_id": "EVT_20260129_230624_8654",
+    "timestamp": "2026-01-29T23:06:24.261990"
+}

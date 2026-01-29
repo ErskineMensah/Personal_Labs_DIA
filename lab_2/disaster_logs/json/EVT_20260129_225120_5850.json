@@ -1,0 +1,10 @@
+{
+    "type": "FLOOD",
+    "severity": "MODERATE",
+    "damage_pct": 31.5,
+    "affected_area": 350.04,
+    "casualties": 71,
+    "location": "Iron Port",
+    "event_id": "EVT_20260129_225120_5850",
+    "timestamp": "2026-01-29T22:51:20.317879"
+}

@@ -1,0 +1,10 @@
+{
+    "type": "EARTHQUAKE",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 86.01,
+    "affected_area": 29.58,
+    "casualties": 161,
+    "location": "Neon Heights",
+    "event_id": "EVT_20260129_225330_4836",
+    "timestamp": "2026-01-29T22:53:30.316330"
+}

@@ -1,0 +1,10 @@
+{
+    "type": "EARTHQUAKE",
+    "severity": "MINIMAL",
+    "damage_pct": 11.19,
+    "affected_area": 167.7,
+    "casualties": 20,
+    "location": "Green Valley",
+    "event_id": "EVT_20260129_230624_4168",
+    "timestamp": "2026-01-29T23:06:24.262636"
+}

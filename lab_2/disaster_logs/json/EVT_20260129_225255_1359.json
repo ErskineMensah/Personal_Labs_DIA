@@ -1,0 +1,10 @@
+{
+    "type": "HURRICANE",
+    "severity": "SEVERE",
+    "damage_pct": 40.83,
+    "affected_area": 56.48,
+    "casualties": 112,
+    "location": "Dusty Outpost",
+    "event_id": "EVT_20260129_225255_1359",
+    "timestamp": "2026-01-29T22:52:55.316203"
+}

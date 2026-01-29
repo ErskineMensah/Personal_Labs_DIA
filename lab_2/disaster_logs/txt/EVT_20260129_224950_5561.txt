@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_224950_5561
+Type: EARTHQUAKE
+Location: Azure Coast
+Severity: MODERATE (39.86%)
+Affected Area: 251.15 km²
+Casualties: 120

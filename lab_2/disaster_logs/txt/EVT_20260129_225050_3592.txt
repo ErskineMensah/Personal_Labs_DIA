@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225050_3592
+Type: TORNADO
+Location: Iron Port
+Severity: CATASTROPHIC (80.94%)
+Affected Area: 93.86 km²
+Casualties: 288

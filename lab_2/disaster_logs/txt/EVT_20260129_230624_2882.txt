@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_230624_2882
+Type: FLOOD
+Location: Iron Port
+Severity: MODERATE (23.75%)
+Affected Area: 430.41 km²
+Casualties: 80

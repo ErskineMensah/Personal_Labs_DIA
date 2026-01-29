@@ -1,0 +1,10 @@
+{
+    "type": "EARTHQUAKE",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 82.21,
+    "affected_area": 68.21,
+    "casualties": 260,
+    "location": "Echo Peaks",
+    "event_id": "EVT_20260129_225100_6879",
+    "timestamp": "2026-01-29T22:51:00.317548"
+}

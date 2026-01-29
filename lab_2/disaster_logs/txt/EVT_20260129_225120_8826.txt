@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225120_8826
+Type: HURRICANE
+Location: Echo Peaks
+Severity: CATASTROPHIC (83.22%)
+Affected Area: 39.25 km²
+Casualties: 180

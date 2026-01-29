@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225305_8025
+Type: HURRICANE
+Location: Iron Port
+Severity: EXTREME (62.15%)
+Affected Area: 334.32 km²
+Casualties: 284

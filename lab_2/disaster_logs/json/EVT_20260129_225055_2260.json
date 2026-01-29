@@ -1,0 +1,10 @@
+{
+    "type": "HURRICANE",
+    "severity": "EXTREME",
+    "damage_pct": 66.55,
+    "affected_area": 496.66,
+    "casualties": 247,
+    "location": "Echo Peaks",
+    "event_id": "EVT_20260129_225055_2260",
+    "timestamp": "2026-01-29T22:50:55.317882"
+}

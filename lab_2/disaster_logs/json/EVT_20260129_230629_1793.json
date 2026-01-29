@@ -1,0 +1,10 @@
+{
+    "type": "EARTHQUAKE",
+    "severity": "EXTREME",
+    "damage_pct": 68.81,
+    "affected_area": 420.98,
+    "casualties": 319,
+    "location": "Dusty Outpost",
+    "event_id": "EVT_20260129_230629_1793",
+    "timestamp": "2026-01-29T23:06:29.264567"
+}

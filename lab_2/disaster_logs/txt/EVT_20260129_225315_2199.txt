@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225315_2199
+Type: EARTHQUAKE
+Location: Neon Heights
+Severity: SEVERE (59.23%)
+Affected Area: 192.33 km²
+Casualties: 102

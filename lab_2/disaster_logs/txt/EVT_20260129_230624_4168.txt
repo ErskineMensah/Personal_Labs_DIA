@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_230624_4168
+Type: EARTHQUAKE
+Location: Green Valley
+Severity: MINIMAL (11.19%)
+Affected Area: 167.7 km²
+Casualties: 20

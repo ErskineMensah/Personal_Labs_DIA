@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_224950_4875
+Type: HURRICANE
+Location: Green Valley
+Severity: MODERATE (21.47%)
+Affected Area: 16.07 km²
+Casualties: 37

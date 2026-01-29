@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225025_8469
+Type: FLOOD
+Location: Echo Peaks
+Severity: SEVERE (45.23%)
+Affected Area: 409.13 km²
+Casualties: 179

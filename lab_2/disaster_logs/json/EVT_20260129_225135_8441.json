@@ -1,0 +1,10 @@
+{
+    "type": "HURRICANE",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 97.15,
+    "affected_area": 62.74,
+    "casualties": 99,
+    "location": "Azure Coast",
+    "event_id": "EVT_20260129_225135_8441",
+    "timestamp": "2026-01-29T22:51:35.315547"
+}

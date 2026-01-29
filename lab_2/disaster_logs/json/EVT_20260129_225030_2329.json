@@ -1,0 +1,10 @@
+{
+    "type": "HURRICANE",
+    "severity": "SEVERE",
+    "damage_pct": 58.18,
+    "affected_area": 38.74,
+    "casualties": 122,
+    "location": "Iron Port",
+    "event_id": "EVT_20260129_225030_2329",
+    "timestamp": "2026-01-29T22:50:30.316145"
+}

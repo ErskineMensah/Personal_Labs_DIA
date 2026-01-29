@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_230614_3313
+Type: HURRICANE
+Location: Dusty Outpost
+Severity: CATASTROPHIC (83.26%)
+Affected Area: 252.35 km²
+Casualties: 95

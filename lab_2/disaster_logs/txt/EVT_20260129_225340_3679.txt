@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225340_3679
+Type: WILDFIRE
+Location: Green Valley
+Severity: MODERATE (23.28%)
+Affected Area: 119.67 km²
+Casualties: 99

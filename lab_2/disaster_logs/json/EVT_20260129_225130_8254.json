@@ -1,0 +1,10 @@
+{
+    "type": "HURRICANE",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 85.62,
+    "affected_area": 448.06,
+    "casualties": 278,
+    "location": "Riverside Zone",
+    "event_id": "EVT_20260129_225130_8254",
+    "timestamp": "2026-01-29T22:51:30.317065"
+}

@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225130_8564
+Type: HURRICANE
+Location: Azure Coast
+Severity: SEVERE (57.72%)
+Affected Area: 41.06 km²
+Casualties: 200

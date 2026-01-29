@@ -1,0 +1,10 @@
+{
+    "type": "WILDFIRE",
+    "severity": "MODERATE",
+    "damage_pct": 23.42,
+    "affected_area": 208.15,
+    "casualties": 81,
+    "location": "Neon Heights",
+    "event_id": "EVT_20260129_225100_5288",
+    "timestamp": "2026-01-29T22:51:00.316847"
+}

@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225345_7344
+Type: EARTHQUAKE
+Location: Iron Port
+Severity: SEVERE (50.63%)
+Affected Area: 404.49 km²
+Casualties: 203

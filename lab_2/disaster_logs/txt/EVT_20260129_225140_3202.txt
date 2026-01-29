@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225140_3202
+Type: FLOOD
+Location: Dusty Outpost
+Severity: CATASTROPHIC (91.14%)
+Affected Area: 481.15 km²
+Casualties: 264

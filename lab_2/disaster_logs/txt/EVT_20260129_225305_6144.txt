@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225305_6144
+Type: FLOOD
+Location: Neon Heights
+Severity: MODERATE (29.22%)
+Affected Area: 55.27 km²
+Casualties: 142

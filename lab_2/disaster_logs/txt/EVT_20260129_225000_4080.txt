@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225000_4080
+Type: TORNADO
+Location: Neon Heights
+Severity: EXTREME (69.73%)
+Affected Area: 414.31 km²
+Casualties: 220

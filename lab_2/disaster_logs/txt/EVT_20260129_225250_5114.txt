@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225250_5114
+Type: FLOOD
+Location: Green Valley
+Severity: CATASTROPHIC (92.66%)
+Affected Area: 182.42 km²
+Casualties: 122

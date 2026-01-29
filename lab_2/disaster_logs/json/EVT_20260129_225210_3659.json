@@ -1,0 +1,10 @@
+{
+    "type": "EARTHQUAKE",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 82.77,
+    "affected_area": 102.08,
+    "casualties": 233,
+    "location": "Azure Coast",
+    "event_id": "EVT_20260129_225210_3659",
+    "timestamp": "2026-01-29T22:52:10.315731"
+}

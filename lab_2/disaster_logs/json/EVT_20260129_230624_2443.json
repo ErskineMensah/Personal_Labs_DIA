@@ -1,0 +1,10 @@
+{
+    "type": "EARTHQUAKE",
+    "severity": "EXTREME",
+    "damage_pct": 76.52,
+    "affected_area": 102.27,
+    "casualties": 337,
+    "location": "Riverside Zone",
+    "event_id": "EVT_20260129_230624_2443",
+    "timestamp": "2026-01-29T23:06:24.263172"
+}

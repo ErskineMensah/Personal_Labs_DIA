@@ -1,0 +1,10 @@
+{
+    "type": "HURRICANE",
+    "severity": "EXTREME",
+    "damage_pct": 62.88,
+    "affected_area": 418.13,
+    "casualties": 234,
+    "location": "Neon Heights",
+    "event_id": "EVT_20260129_225205_1718",
+    "timestamp": "2026-01-29T22:52:05.316809"
+}

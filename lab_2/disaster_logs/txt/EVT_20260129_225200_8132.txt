@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225200_8132
+Type: HURRICANE
+Location: Neon Heights
+Severity: EXTREME (74.48%)
+Affected Area: 160.46 km²
+Casualties: 87

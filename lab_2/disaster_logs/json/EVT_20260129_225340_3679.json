@@ -1,0 +1,10 @@
+{
+    "type": "WILDFIRE",
+    "severity": "MODERATE",
+    "damage_pct": 23.28,
+    "affected_area": 119.67,
+    "casualties": 99,
+    "location": "Green Valley",
+    "event_id": "EVT_20260129_225340_3679",
+    "timestamp": "2026-01-29T22:53:40.315955"
+}

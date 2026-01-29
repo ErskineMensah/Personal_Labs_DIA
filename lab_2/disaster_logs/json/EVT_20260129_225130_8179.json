@@ -1,0 +1,10 @@
+{
+    "type": "FLOOD",
+    "severity": "SEVERE",
+    "damage_pct": 57.12,
+    "affected_area": 72.25,
+    "casualties": 124,
+    "location": "Green Valley",
+    "event_id": "EVT_20260129_225130_8179",
+    "timestamp": "2026-01-29T22:51:30.316537"
+}

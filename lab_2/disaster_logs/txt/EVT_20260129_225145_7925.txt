@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225145_7925
+Type: FLOOD
+Location: Azure Coast
+Severity: SEVERE (48.31%)
+Affected Area: 51.88 km²
+Casualties: 129

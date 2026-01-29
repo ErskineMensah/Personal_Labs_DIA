@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225030_8073
+Type: FLOOD
+Location: Riverside Zone
+Severity: SEVERE (58.96%)
+Affected Area: 334.02 km²
+Casualties: 82

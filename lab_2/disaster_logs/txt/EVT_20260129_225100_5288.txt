@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260129_225100_5288
+Type: WILDFIRE
+Location: Neon Heights
+Severity: MODERATE (23.42%)
+Affected Area: 208.15 km²
+Casualties: 81

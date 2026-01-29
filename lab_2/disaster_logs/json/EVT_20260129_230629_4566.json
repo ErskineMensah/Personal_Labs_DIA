@@ -1,0 +1,10 @@
+{
+    "type": "FLOOD",
+    "severity": "CATASTROPHIC",
+    "damage_pct": 87.78,
+    "affected_area": 178.62,
+    "casualties": 356,
+    "location": "Riverside Zone",
+    "event_id": "EVT_20260129_230629_4566",
+    "timestamp": "2026-01-29T23:06:29.264925"
+}
