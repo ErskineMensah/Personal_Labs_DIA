@@ -1,0 +1,10 @@
+{
+    "type": "FLOOD",
+    "severity": "MODERATE",
+    "damage_pct": 36.08,
+    "affected_area": 295.8,
+    "casualties": 152,
+    "location": "Echo Peaks",
+    "event_id": "EVT_20260221_224132_1223",
+    "timestamp": "2026-02-21T22:41:32.358796"
+}

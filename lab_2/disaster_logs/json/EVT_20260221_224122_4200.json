@@ -1,0 +1,10 @@
+{
+    "type": "FLOOD",
+    "severity": "MODERATE",
+    "damage_pct": 29.67,
+    "affected_area": 242.46,
+    "casualties": 124,
+    "location": "Neon Heights",
+    "event_id": "EVT_20260221_224122_4200",
+    "timestamp": "2026-02-21T22:41:22.358115"
+}

@@ -1,0 +1,10 @@
+{
+    "type": "TORNADO",
+    "severity": "EXTREME",
+    "damage_pct": 66.63,
+    "affected_area": 428.81,
+    "casualties": 126,
+    "location": "Echo Peaks",
+    "event_id": "EVT_20260221_224137_7519",
+    "timestamp": "2026-02-21T22:41:37.361033"
+}

@@ -1,0 +1,7 @@
+🚨 DISASTER EVENT DETECTED 🚨
+Event ID: EVT_20260221_224137_7519
+Type: TORNADO
+Location: Echo Peaks
+Severity: EXTREME (66.63%)
+Affected Area: 428.81 km²
+Casualties: 126
